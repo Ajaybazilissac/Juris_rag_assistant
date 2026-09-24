@@ -1,0 +1,12 @@
+# To be populated during implementation
+# LangChain
+# LangChain integrations
+# Qdrant client
+# Docling
+# OCR
+# Embeddings
+# Reranking
+# FastAPI
+# Streamlit
+# Pydantic
+# Evaluation
